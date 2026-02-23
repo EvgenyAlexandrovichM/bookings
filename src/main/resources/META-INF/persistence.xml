@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<persistence xmlns="https://jakarta.ee/xml/ns/persistence"
+             version="3.0">
+
+    <persistence-unit name="bookings">
+        <provider>org.hibernate.jpa.HibernatePersistenceProvider</provider>
+
+        <class>effectivemobile.entity.Aircraft</class>
+        <class>effectivemobile.entity.Airport</class>
+        <class>effectivemobile.entity.Seat</class>
+        <class>effectivemobile.entity.SeatId</class>
+        <class>effectivemobile.entity.Ticket</class>
+        <class>effectivemobile.entity.Flight</class>
+        <class>effectivemobile.entity.Booking</class>
+        <class>effectivemobile.entity.TicketFlight</class>
+        <class>effectivemobile.entity.TicketFlightId</class>
+        <class>effectivemobile.entity.BoardingPass</class>
+        <class>effectivemobile.entity.BoardingPassId</class>
+
+
+
+
+
+        <properties>
+            <property name="jakarta.persistence.jdbc.url" value="jdbc:postgresql://localhost:5432/bookings"/>
+            <property name="jakarta.persistence.jdbc.user" value="user"/>
+            <property name="jakarta.persistence.jdbc.password" value="123456"/>
+            <property name="jakarta.persistence.jdbc.driver" value="org.postgresql.Driver"/>
+
+            <property name="hibernate.hbm2ddl.auto" value="update"/>
+            <property name="hibernate.dialect" value="org.hibernate.dialect.PostgreSQLDialect"/>
+            <property name="hibernate.show_sql" value="true"/>
+            <property name="hibernate.format_sql" value="true"/>
+            <property name="hibernate.default_schema" value="bookings"/>
+
+        </properties>
+    </persistence-unit>
+</persistence>
